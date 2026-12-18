@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Web build outputs
+dist/
+
+# Tauri Rust build artifacts
+src-tauri/target/
+
+# Android Gradle build artifacts & keystores
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+*.keystore
+*.jks
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tsbuildinfo
